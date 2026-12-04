@@ -1,4 +1,14 @@
 (function () {
+  const contact = document.querySelector('.rail-contact');
+  const footer = document.querySelector('.site-footer');
+  if (!contact || !footer || !('IntersectionObserver' in window)) return;
+
+  new IntersectionObserver((entries) => {
+    contact.classList.toggle('is-behind-footer', entries[0].isIntersecting);
+  }).observe(footer);
+})();
+
+(function () {
   const nav = document.querySelector('.rail-nav');
   if (!nav) return;
 

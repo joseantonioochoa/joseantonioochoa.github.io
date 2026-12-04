@@ -210,6 +210,16 @@
     flex-direction: column;
     gap: var(--space-2xs);
   }
+
+  .rail-contact {
+    transition: opacity var(--motion-base) var(--motion-ease), visibility 0s linear 0s;
+  }
+
+  .rail-contact.is-behind-footer {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity var(--motion-base) var(--motion-ease), visibility 0s linear var(--motion-base);
+  }
 }
 
 .site-footer {
@@ -341,5 +351,12 @@
     position: absolute;
     top: var(--closing-band-pebble-top);
     left: var(--closing-band-pebble-left);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rail-contact,
+  .rail-contact.is-behind-footer {
+    transition: none;
   }
 }
