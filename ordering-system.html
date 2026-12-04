@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/ordering-system.css">
   <link rel="stylesheet" href="css/motion.css">
-  <script data-opener="first visit of a browser session, only when the styles arrive early" data-opener-limit-ms="1000">try { if (!sessionStorage.getItem('opener-seen') && matchMedia('(prefers-reduced-motion: no-preference)').matches) { sessionStorage.setItem('opener-seen', '1'); if (performance.now() < Number(document.currentScript.dataset.openerLimitMs)) document.documentElement.classList.add('opener'); } } catch (error) {}</script>
+  <script data-opener-limit-ms="1000">try { if (!sessionStorage.getItem('opener-seen') && matchMedia('(prefers-reduced-motion: no-preference)').matches) { sessionStorage.setItem('opener-seen', '1'); if (performance.now() < Number(document.currentScript.dataset.openerLimitMs)) document.documentElement.classList.add('opener'); } } catch (error) {}</script>
 
   <script src="js/nav.js" defer></script>
   <script src="js/copy-email.js" defer></script>
@@ -42,31 +42,31 @@
   <script src="js/print-preview.js" defer></script>
 </head>
 <body>
-  <a class="skip-link label" href="#content" data-copy="site.shell.skip-link">Skip to content</a>
+  <a class="skip-link label" href="#content">Skip to content</a>
 
   <div class="page">
 
-    <header class="rail rail-case" data-figma="256:1374 256:2601 256:2610">
+    <header class="rail rail-case">
       <div class="rail-top">
         <a class="rail-logo" href="index.html">
           <img src="assets/logo-mark.svg" alt="Home" width="32" height="32">
         </a>
 
         <div class="rail-identity">
-          <p class="heading-3" data-copy="site.rail.name">José Antonio Ochoa</p>
-          <p class="body-s rail-role" data-copy="site.rail.role">Product &amp; Web Designer</p>
+          <p class="heading-3">José Antonio Ochoa</p>
+          <p class="body-s rail-role">Product &amp; Web Designer</p>
         </div>
 
-        <a class="link-standalone label rail-back" href="index.html" data-copy="case1.rail.back">← Home</a>
+        <a class="link-standalone label rail-back" href="index.html">← Home</a>
 
-        <p class="eyebrow rail-eyebrow" data-copy="case1.rail.eyebrow">Case study</p>
+        <p class="eyebrow rail-eyebrow">Case study</p>
 
         <nav class="rail-nav" aria-label="Sections">
           <ol class="rail-list">
-            <li><a class="rail-link" href="#found"><span class="label rail-label" data-copy="case1.rail.found">What I found</span></a></li>
-            <li><a class="rail-link" href="#built"><span class="label rail-label" data-copy="case1.rail.built">What I built</span></a></li>
-            <li><a class="rail-link" href="#results"><span class="label rail-label" data-copy="case1.rail.results">Results</span></a></li>
-            <li><a class="rail-link" href="#design-system"><span class="label rail-label" data-copy="case1.rail.design-system">Design system</span></a></li>
+            <li><a class="rail-link" href="#found"><span class="label rail-label">What I found</span></a></li>
+            <li><a class="rail-link" href="#built"><span class="label rail-label">What I built</span></a></li>
+            <li><a class="rail-link" href="#results"><span class="label rail-label">Results</span></a></li>
+            <li><a class="rail-link" href="#design-system"><span class="label rail-label">Design system</span></a></li>
           </ol>
         </nav>
       </div>
@@ -74,54 +74,54 @@
       <ul class="rail-contact">
         <li class="copy-wrap">
           <a class="link-standalone label copy-email" href="mailto:jose.ochoa.conner@gmail.com">
-            <span data-copy="site.rail.copy-email">Copy email</span>
+            <span>Copy email</span>
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M8.5 7H15.5C16.3284 7 17 7.67157 17 8.5V15.5C17 16.3284 16.3284 17 15.5 17H8.5C7.67157 17 7 16.3284 7 15.5V8.5C7 7.67157 7.67157 7 8.5 7Z" stroke-width="1.5" stroke="currentColor"/><path d="M13 4.5V4C13 3.73478 12.8946 3.48043 12.7071 3.29289C12.5196 3.10536 12.2652 3 12 3H4C3.73478 3 3.48043 3.10536 3.29289 3.29289C3.10536 3.48043 3 3.73478 3 4V12C3 12.2652 3.10536 12.5196 3.29289 12.7071C3.48043 12.8946 3.73478 13 4 13H4.5" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg>
           </a>
-          <span class="tooltip caption" role="status" data-copy="site.copy-email.copied" data-message="Email copied" data-figma="245:803"></span>
+          <span class="tooltip caption" role="status" data-message="Email copied"></span>
         </li>
         <li>
           <a class="link-standalone label" href="https://www.linkedin.com/in/jose-antonio-ochoa/">
-            <span data-copy="site.rail.linkedin">LinkedIn</span>
+            <span>LinkedIn</span>
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M15.4999 13.25C15.4999 13.6642 15.1642 14 14.7499 14C14.3357 14 13.9999 13.6642 13.9999 13.25V8.56055L7.28022 15.2803C6.98732 15.5732 6.51256 15.5732 6.21967 15.2803C5.92678 14.9874 5.92678 14.5126 6.21967 14.2197L12.9394 7.5H8.24994C7.83573 7.5 7.49994 7.16421 7.49994 6.75C7.49994 6.33579 7.83573 6 8.24994 6H14.7499C15.1642 6 15.4999 6.33579 15.4999 6.75V13.25Z" fill="currentColor"/></svg>
           </a>
         </li>
         <li>
           <a class="link-standalone label" href="assets/jose-antonio-ochoa-resume.pdf" type="application/pdf" download>
-            <span data-copy="site.rail.resume">Resume (PDF)</span>
+            <span>Resume (PDF)</span>
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M15.5303 10.4697C15.8232 10.7626 15.8232 11.2374 15.5303 11.5303L10.5303 16.5303C10.2374 16.8232 9.76262 16.8232 9.46972 16.5303L4.46972 11.5303C4.17683 11.2374 4.17683 10.7626 4.46972 10.4697C4.76261 10.1768 5.23738 10.1768 5.53027 10.4697L9.25 14.1895V4C9.25 3.58579 9.58578 3.25 10 3.25C10.4142 3.25 10.75 3.58579 10.75 4V14.1895L14.4697 10.4697C14.7626 10.1768 15.2374 10.1768 15.5303 10.4697Z" fill="currentColor"/></svg>
           </a>
         </li>
       </ul>
     </header>
 
-    <main id="content" class="sheet sheet-case" tabindex="-1" data-figma="256:1427 256:2623">
+    <main id="content" class="sheet sheet-case" tabindex="-1">
 
-      <section id="found" class="block found" data-block="1 · What I found" data-figma="256:1428 256:2624">
+      <section id="found" class="block found">
 
-        <div class="case-head" data-figma="256:1429 256:2625">
-          <p class="eyebrow case-head-eyebrow" data-copy="case1.head.eyebrow">Community Food Co-op · Bakery and deli ordering system</p>
-          <h1 class="display-l" data-copy="case1.head.title">Bakery and deli ordering system</h1>
+        <div class="case-head">
+          <p class="eyebrow case-head-eyebrow">Community Food Co-op · Bakery and deli ordering system</p>
+          <h1 class="display-l">Bakery and deli ordering system</h1>
         </div>
 
-        <div class="found-content" data-figma="373:3331 632:3885">
-          <div class="section-header" data-figma="373:3332 632:3886">
-            <p class="eyebrow section-eyebrow" data-copy="case1.found.eyebrow">What I found</p>
-            <h2 class="heading-2" data-copy="case1.found.headline">Manual orders were costing staff time and slowing both teams down</h2>
-            <p class="body-m found-intro" data-copy="case1.found.intro">The Co-op's bakery and deli take hundreds of custom orders a year, with the biggest rush around the holidays. To understand where the process broke down, I observed the bakery team processing online orders, interviewed staff from both departments, mapped the order journey from purchase to pickup and analyzed 12 months of order data. Three findings shaped the product.</p>
+        <div class="found-content">
+          <div class="section-header">
+            <p class="eyebrow section-eyebrow">What I found</p>
+            <h2 class="heading-2">Manual orders were costing staff time and slowing both teams down</h2>
+            <p class="body-m found-intro">The Co-op's bakery and deli take hundreds of custom orders a year, with the biggest rush around the holidays. To understand where the process broke down, I observed the bakery team processing online orders, interviewed staff from both departments, mapped the order journey from purchase to pickup and analyzed 12 months of order data. Three findings shaped the product.</p>
           </div>
 
-          <div class="findings" data-figma="628:3493 632:3890">
-            <div class="finding" data-figma="628:3494 632:3891">
+          <div class="findings">
+            <div class="finding">
               <div class="finding-text">
-                <h3 class="label" data-copy="case1.found.phone-title">Phone orders</h3>
-                <p class="body-s finding-paragraph" data-copy="case1.found.phone-text">Customers struggled to complete orders in the online store, so they called instead. Over the year, 55% of orders were placed by staff over the phone, plus frequent calls to change or cancel. Every call took staff away from production. The online store needed to work well enough that customers could order on their own.</p>
+                <h3 class="label">Phone orders</h3>
+                <p class="body-s finding-paragraph">Customers struggled to complete orders in the online store, so they called instead. Over the year, 55% of orders were placed by staff over the phone, plus frequent calls to change or cancel. Every call took staff away from production. The online store needed to work well enough that customers could order on their own.</p>
               </div>
-              <figure class="finding-graphic orders-chart" data-figma="627:3584 628:3498 632:3895">
+              <figure class="finding-graphic orders-chart">
                 <div class="orders-chart-box">
-                  <p class="caption orders-chart-total" data-copy="case1.found.chart-total">1,158 orders · <span class="orders-chart-share">55% by phone</span></p>
+                  <p class="caption orders-chart-total">1,158 orders · <span class="orders-chart-share">55% by phone</span></p>
                   <div class="orders-chart-plot" aria-hidden="true" style="--most: 151">
-                    <p class="caption orders-chart-holiday" data-copy="case1.found.chart-holiday">Holiday sale</p>
-                    <p class="caption orders-chart-key" style="--online: 30; --phone: 46"><span class="orders-chart-key-online" data-copy="case1.found.chart-online">Online</span><span class="orders-chart-key-phone" data-copy="case1.found.chart-phone">By phone</span></p>
+                    <p class="caption orders-chart-holiday">Holiday sale</p>
+                    <p class="caption orders-chart-key" style="--online: 30; --phone: 46"><span class="orders-chart-key-online">Online</span><span class="orders-chart-key-phone">By phone</span></p>
                     <ol class="orders-chart-bars" role="list">
                       <li class="orders-chart-month" style="--online: 30; --phone: 46"><span class="orders-chart-online"></span><span class="orders-chart-phone"></span></li>
                       <li class="orders-chart-month" style="--online: 44; --phone: 63"><span class="orders-chart-online"></span><span class="orders-chart-phone"></span></li>
@@ -136,12 +136,12 @@
                       <li class="orders-chart-month" style="--online: 40; --phone: 35"><span class="orders-chart-online"></span><span class="orders-chart-phone"></span></li>
                       <li class="orders-chart-month" style="--online: 50; --phone: 46"><span class="orders-chart-online"></span><span class="orders-chart-phone"></span></li>
                     </ol>
-                    <p class="caption orders-chart-start" data-copy="case1.found.chart-start">Apr 2025</p>
-                    <p class="caption orders-chart-end" data-copy="case1.found.chart-end">Mar 2026</p>
+                    <p class="caption orders-chart-start">Apr 2025</p>
+                    <p class="caption orders-chart-end">Mar 2026</p>
                   </div>
                 </div>
                 <div class="visually-hidden">
-                  <table data-copy="case1.found.chart-table">
+                  <table>
                     <caption>Orders each month, April 2025 to March 2026</caption>
                     <thead>
                       <tr><th scope="col">Month</th> <th scope="col">By phone</th> <th scope="col">Online</th> <th scope="col">Total</th></tr>
@@ -162,40 +162,40 @@
                     </tbody>
                   </table>
                 </div>
-                <figcaption class="caption finding-caption" data-copy="case1.found.chart-caption">Orders by month</figcaption>
+                <figcaption class="caption finding-caption">Orders by month</figcaption>
               </figure>
             </div>
 
-            <div class="finding" data-figma="628:3545 632:3942">
+            <div class="finding">
               <div class="finding-text">
-                <h3 class="label" data-copy="case1.found.kitchens-title">One order, two kitchens</h3>
-                <p class="body-s finding-paragraph" data-copy="case1.found.kitchens-text">The bakery and deli ran separate processes, but every holiday order needed both. The journey map showed orders moving through printed emails, spreadsheets and handwritten tickets, with no shared view of what was in progress. Both teams needed one source of truth for every order.</p>
+                <h3 class="label">One order, two kitchens</h3>
+                <p class="body-s finding-paragraph">The bakery and deli ran separate processes, but every holiday order needed both. The journey map showed orders moving through printed emails, spreadsheets and handwritten tickets, with no shared view of what was in progress. Both teams needed one source of truth for every order.</p>
               </div>
-              <div class="finding-graphic lanes" data-figma="627:3609 628:3549 632:3946">
+              <div class="finding-graphic lanes">
                 <svg class="lanes-lines lanes-lines-wide" viewBox="112 0 189 180" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M112 46H221C261 46 271 90 301 90M112 134H221C261 134 271 90 301 90" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" stroke-dashoffset="2.5" vector-effect="non-scaling-stroke"/></svg>
                 <svg class="lanes-lines lanes-lines-narrow" viewBox="108 0 126 180" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M108 46H161C198 46 206 90 234 90M108 134H161C198 134 206 90 234 90" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" stroke-dashoffset="2.5" vector-effect="non-scaling-stroke"/></svg>
                 <span class="lanes-dot" aria-hidden="true"></span>
-                <p class="caption lanes-kitchen lanes-deli"><span class="lanes-name" data-copy="case1.found.lanes-deli">Deli</span> <span class="lanes-goods" data-copy="case1.found.lanes-deli-goods">bundles, turkey</span></p>
-                <p class="caption lanes-paper lanes-paper-deli" data-copy="case1.found.lanes-deli-paper">printed email, spreadsheets</p>
-                <p class="caption lanes-kitchen lanes-bakery"><span class="lanes-name" data-copy="case1.found.lanes-bakery">Bakery</span> <span class="lanes-goods" data-copy="case1.found.lanes-bakery-goods">desserts</span></p>
-                <p class="caption lanes-paper lanes-paper-bakery" data-copy="case1.found.lanes-bakery-paper">handwritten ticket</p>
-                <p class="caption lanes-pickup" data-copy="case1.found.lanes-pickup">Pickup at the<br>customer's store</p>
+                <p class="caption lanes-kitchen lanes-deli"><span class="lanes-name">Deli</span> <span class="lanes-goods">bundles, turkey</span></p>
+                <p class="caption lanes-paper lanes-paper-deli">printed email, spreadsheets</p>
+                <p class="caption lanes-kitchen lanes-bakery"><span class="lanes-name">Bakery</span> <span class="lanes-goods">desserts</span></p>
+                <p class="caption lanes-paper lanes-paper-bakery">handwritten ticket</p>
+                <p class="caption lanes-pickup">Pickup at the<br>customer's store</p>
               </div>
             </div>
 
-            <div class="finding" data-figma="628:3562 632:3959">
+            <div class="finding">
               <div class="finding-text">
-                <h3 class="label" data-copy="case1.found.requirements-title">Requirements</h3>
-                <p class="body-s finding-paragraph" data-copy="case1.found.requirements-text">Analyzing the research showed what requirements were needed. The register system couldn't change, the kitchens would keep working from paper, card details had to stay with the payment provider, and staff needed to edit the menu without code. No existing tool met all four, so I designed a custom system around them instead of asking the staff to change how they work.</p>
+                <h3 class="label">Requirements</h3>
+                <p class="body-s finding-paragraph">Analyzing the research showed what requirements were needed. The register system couldn't change, the kitchens would keep working from paper, card details had to stay with the payment provider, and staff needed to edit the menu without code. No existing tool met all four, so I designed a custom system around them instead of asking the staff to change how they work.</p>
               </div>
-              <div class="finding-graphic requirements" data-figma="627:3638 628:3566 632:3963">
-                <p class="caption requirements-label" data-copy="case1.found.requirements-label">Requirements</p>
+              <div class="finding-graphic requirements">
+                <p class="caption requirements-label">Requirements</p>
                 <ul class="requirements-list" role="list">
-                  <li class="caption requirements-item" data-copy="case1.found.requirement-1">The Co-op's register system, left as it is</li>
-                  <li class="caption requirements-item" data-copy="case1.found.requirement-2">Both kitchens bake and cook from printed sheets</li>
-                  <li class="caption requirements-item" data-copy="case1.found.requirement-3">Card details stay with the payment provider</li>
-                  <li class="caption requirements-item" data-copy="case1.found.requirement-4">Staff edit the menu and wording without code</li>
-                  <li class="caption requirements-item requirements-new" data-copy="case1.found.requirement-new">New: one ordering system, built around them</li>
+                  <li class="caption requirements-item">The Co-op's register system, left as it is</li>
+                  <li class="caption requirements-item">Both kitchens bake and cook from printed sheets</li>
+                  <li class="caption requirements-item">Card details stay with the payment provider</li>
+                  <li class="caption requirements-item">Staff edit the menu and wording without code</li>
+                  <li class="caption requirements-item requirements-new">New: one ordering system, built around them</li>
                 </ul>
               </div>
             </div>
@@ -203,99 +203,99 @@
         </div>
       </section>
 
-      <section id="built" class="block built" data-block="2 · What I built" data-figma="630:3561 633:3925">
-        <div class="section-header" data-figma="630:3563 633:3926">
-          <p class="eyebrow section-eyebrow" data-copy="case1.built.eyebrow">What I built</p>
-          <h2 class="heading-2" data-copy="case1.built.headline">One system, from storefront to pickup</h2>
-          <p class="body-m section-intro" data-copy="case1.built.intro" data-figma="739:4431">Each part of the system answers one of the research findings.</p>
+      <section id="built" class="block built">
+        <div class="section-header">
+          <p class="eyebrow section-eyebrow">What I built</p>
+          <h2 class="heading-2">One system, from storefront to pickup</h2>
+          <p class="body-m section-intro">Each part of the system answers one of the research findings.</p>
         </div>
 
-        <div class="built-parts" data-figma="630:3567">
-          <div class="built-part store" data-figma="630:3568 633:3930">
-            <div class="store-stills" id="store-stills" role="region" tabindex="0" aria-labelledby="store-title" data-figma="630:3569 633:3931">
+        <div class="built-parts">
+          <div class="built-part store">
+            <div class="store-stills" id="store-stills" role="region" tabindex="0" aria-labelledby="store-title">
               <ul class="store-track" role="list">
                 <li class="store-still">
                   <img class="store-image" src="assets/img/case1-store-still-1-780.webp" srcset="assets/img/case1-store-still-1-390.webp 390w, assets/img/case1-store-still-1-780.webp 780w" sizes="(min-width: 1024px) 320px, 280px" width="390" height="844" loading="lazy" decoding="async" alt="Step 1 of 5 of the cake builder on a phone: pick the pickup date on a calendar, then the store.">
-                  <span class="store-still-label" hidden data-copy="case1.built.still-1">1 · Store and day first</span>
+                  <span class="store-still-label" hidden>1 · Store and day first</span>
                 </li>
                 <li class="store-still">
                   <img class="store-image" src="assets/img/case1-store-still-2-780.webp" srcset="assets/img/case1-store-still-2-390.webp 390w, assets/img/case1-store-still-2-780.webp 780w" sizes="(min-width: 1024px) 320px, 280px" width="390" height="844" loading="lazy" decoding="async" alt="Step 4 of 5: choose the frosting. Each choice says what it is made of, and its ingredients open below it.">
-                  <span class="store-still-label" hidden data-copy="case1.built.still-2">2 · Ingredients for every option</span>
+                  <span class="store-still-label" hidden>2 · Ingredients for every option</span>
                 </li>
                 <li class="store-still">
                   <img class="store-image" src="assets/img/case1-store-still-3-780.webp" srcset="assets/img/case1-store-still-3-390.webp 390w, assets/img/case1-store-still-3-780.webp 780w" sizes="(min-width: 1024px) 320px, 280px" width="390" height="844" loading="lazy" decoding="async" alt="The last step: optional decorations with their prices, then a summary of every choice and the total, $44.99.">
-                  <span class="store-still-label" hidden data-copy="case1.built.still-3">3 · Every choice, priced and editable</span>
+                  <span class="store-still-label" hidden>3 · Every choice, priced and editable</span>
                 </li>
               </ul>
             </div>
 
-            <div class="store-controls" data-figma="630:3570 633:3934">
+            <div class="store-controls">
               <p class="caption store-status" aria-live="polite" aria-atomic="true">
-                <span class="store-label" data-copy="case1.built.still-1">1 · Store and day first</span>
-                <span class="store-count" data-copy="case1.built.still-count">1 / 3</span>
+                <span class="store-label">1 · Store and day first</span>
+                <span class="store-count">1 / 3</span>
               </p>
-              <button class="icon-button store-previous" type="button" aria-label="Previous still" aria-controls="store-stills" aria-disabled="true" data-figma="630:3573">
+              <button class="icon-button store-previous" type="button" aria-label="Previous still" aria-controls="store-stills" aria-disabled="true">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M9.53024 15.5303C9.23735 15.8232 8.76259 15.8232 8.4697 15.5303L3.4697 10.5303C3.1768 10.2374 3.1768 9.76262 3.4697 9.46973L8.4697 4.46973C8.76259 4.17683 9.23735 4.17683 9.53024 4.46973C9.82314 4.76262 9.82314 5.23738 9.53024 5.53027L5.81052 9.25L16 9.25C16.4142 9.25 16.75 9.58579 16.75 10C16.75 10.4142 16.4142 10.75 16 10.75L5.81052 10.75L9.53024 14.4697C9.82314 14.7626 9.82314 15.2374 9.53024 15.5303Z" fill="currentColor"/></svg>
               </button>
-              <button class="icon-button store-next" type="button" aria-label="Next still" aria-controls="store-stills" aria-disabled="false" data-figma="630:3579">
+              <button class="icon-button store-next" type="button" aria-label="Next still" aria-controls="store-stills" aria-disabled="false">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M11.2197 5.21967C11.5126 4.92678 11.9874 4.92678 12.2803 5.21967L17.2803 10.2197C17.5732 10.5126 17.5732 10.9873 17.2803 11.2802L12.2803 16.2802C11.9874 16.5731 11.5126 16.5731 11.2197 16.2802C10.9268 15.9873 10.9268 15.5126 11.2197 15.2197L14.9395 11.4999H4.75C4.33579 11.4999 4 11.1642 4 10.7499C4 10.3357 4.33579 9.99994 4.75 9.99994H14.9395L11.2197 6.28022C10.9268 5.98732 10.9268 5.51256 11.2197 5.21967Z" fill="currentColor"/></svg>
               </button>
             </div>
 
-            <div class="built-text store-text" data-figma="630:3583 633:3937">
-              <h3 class="label" id="store-title" data-copy="case1.built.store-title">Storefront</h3>
-              <p class="body-s built-paragraph" data-copy="case1.built.store-text">Pickup date and store location first, then the cake. No one should design a cake for a day the bakery can't make. Every option lists its ingredients, and the summary prices each choice and lets customers change any of them before checkout. Customers can see exactly what they're ordering without calling.</p>
+            <div class="built-text store-text">
+              <h3 class="label" id="store-title">Storefront</h3>
+              <p class="body-s built-paragraph">Pickup date and store location first, then the cake. No one should design a cake for a day the bakery can't make. Every option lists its ingredients, and the summary prices each choice and lets customers change any of them before checkout. Customers can see exactly what they're ordering without calling.</p>
             </div>
           </div>
 
-          <div class="built-part staff" data-figma="630:3587 633:3940">
+          <div class="built-part staff">
             <picture class="staff-picture">
               <source media="(max-width: 767px)" srcset="assets/img/case1-staff-screen-phone-358.webp 358w, assets/img/case1-staff-screen-phone-716.webp 716w" sizes="calc(100vw - 32px)" width="358" height="301">
-              <img class="staff-image" src="assets/img/case1-staff-screen-1312.webp" srcset="assets/img/case1-staff-screen-656.webp 656w, assets/img/case1-staff-screen-1312.webp 1312w" sizes="(min-width: 1440px) 656px, (min-width: 1280px) calc(100vw - 784px), (min-width: 1024px) calc(100vw - 416px), calc(100vw - 32px)" width="656" height="418" loading="lazy" decoding="async" alt="The deli's staff screen for Wednesday, Nov 25, redrawn with demo data: the turkey left to sell, 128 orders across two stores and how many are picked up, ready or still to make, then each order with its status, items, pickup day, slot and customer." data-figma="649:5102 649:5103">
+              <img class="staff-image" src="assets/img/case1-staff-screen-1312.webp" srcset="assets/img/case1-staff-screen-656.webp 656w, assets/img/case1-staff-screen-1312.webp 1312w" sizes="(min-width: 1440px) 656px, (min-width: 1280px) calc(100vw - 784px), (min-width: 1024px) calc(100vw - 416px), calc(100vw - 32px)" width="656" height="418" loading="lazy" decoding="async" alt="The deli's staff screen for Wednesday, Nov 25, redrawn with demo data: the turkey left to sell, 128 orders across two stores and how many are picked up, ready or still to make, then each order with its status, items, pickup day, slot and customer.">
             </picture>
-            <div class="built-text" data-figma="630:3908 633:4261">
-              <h3 class="label" data-copy="case1.built.staff-title">Staff dashboard</h3>
-              <p class="body-s built-paragraph" data-copy="case1.built.staff-text">Each team gets its own screen, built on the same orders. The deli's screen shows the whole day at once: turkey left to sell, orders by store and where each order stands.</p>
+            <div class="built-text">
+              <h3 class="label">Staff dashboard</h3>
+              <p class="body-s built-paragraph">Each team gets its own screen, built on the same orders. The deli's screen shows the whole day at once: turkey left to sell, orders by store and where each order stands.</p>
             </div>
           </div>
 
-          <div class="built-part prints" data-figma="630:3911 633:4264">
-            <ul class="print-list" role="list" data-figma="630:3912 633:4265">
-              <li class="print" data-figma="630:3913 633:4266">
+          <div class="built-part prints">
+            <ul class="print-list" role="list">
+              <li class="print">
                 <a class="print-open" href="assets/img/case1-print-cook-1632.webp">
                   <img class="print-thumb" src="assets/img/case1-print-cook-thumb-888.webp" srcset="assets/img/case1-print-cook-thumb-444.webp 444w, assets/img/case1-print-cook-thumb-888.webp 888w" sizes="(min-width: 1280px) calc((100vw - 832px) / 3), (min-width: 1024px) calc((100vw - 464px) / 3), calc((100vw - 56px) / 3)" width="444" height="333" loading="lazy" decoding="async" alt="">
-                  <span class="caption print-label" data-copy="case1.built.print-1">What to cook</span>
+                  <span class="caption print-label">What to cook</span>
                 </a>
               </li>
-              <li class="print" data-figma="630:3916 633:4269">
+              <li class="print">
                 <a class="print-open" href="assets/img/case1-print-order-sheet-1632.webp">
                   <img class="print-thumb" src="assets/img/case1-print-order-sheet-thumb-888.webp" srcset="assets/img/case1-print-order-sheet-thumb-444.webp 444w, assets/img/case1-print-order-sheet-thumb-888.webp 888w" sizes="(min-width: 1280px) calc((100vw - 832px) / 3), (min-width: 1024px) calc((100vw - 464px) / 3), calc((100vw - 56px) / 3)" width="444" height="333" loading="lazy" decoding="async" alt="">
-                  <span class="caption print-label" data-copy="case1.built.print-2">Goes with the bags</span>
+                  <span class="caption print-label">Goes with the bags</span>
                 </a>
               </li>
-              <li class="print" data-figma="630:3919 633:4272">
+              <li class="print">
                 <a class="print-open" href="assets/img/case1-print-pickup-list-1632.webp">
                   <img class="print-thumb" src="assets/img/case1-print-pickup-list-thumb-888.webp" srcset="assets/img/case1-print-pickup-list-thumb-444.webp 444w, assets/img/case1-print-pickup-list-thumb-888.webp 888w" sizes="(min-width: 1280px) calc((100vw - 832px) / 3), (min-width: 1024px) calc((100vw - 464px) / 3), calc((100vw - 56px) / 3)" width="444" height="333" loading="lazy" decoding="async" alt="">
-                  <span class="caption print-label" data-copy="case1.built.print-3">Who picks up</span>
+                  <span class="caption print-label">Who picks up</span>
                 </a>
               </li>
             </ul>
-            <div class="built-text" data-figma="630:3922 633:4275">
-              <h3 class="label" data-copy="case1.built.prints-title">Printed sheets</h3>
-              <p class="body-s built-paragraph" data-copy="case1.built.prints-text">Now, all of the necessary information could be printed for effective logistics. The cooking page adds up every order into totals per item, so no one does the math by hand. Each order gets its own sheet for the bag, and the pickup list shows whether both the bakery's and deli's parts have arrived. Holiday orders get a slot number by last name, printed large so bags are easy to find.</p>
+            <div class="built-text">
+              <h3 class="label">Printed sheets</h3>
+              <p class="body-s built-paragraph">Now, all of the necessary information could be printed for effective logistics. The cooking page adds up every order into totals per item, so no one does the math by hand. Each order gets its own sheet for the bag, and the pickup list shows whether both the bakery's and deli's parts have arrived. Holiday orders get a slot number by last name, printed large so bags are easy to find.</p>
             </div>
           </div>
         </div>
 
-        <div class="also-built" data-figma="630:3926 633:4279">
-          <h3 class="label" data-copy="case1.built.also-title">Also built</h3>
-          <p class="body-s built-paragraph" data-copy="case1.built.also-text">Customers can change or cancel online until the cutoff. Staff edit the menu, seasonal dates and email wording without code. A health tab shows on one screen whether the store is working.</p>
+        <div class="also-built">
+          <h3 class="label">Also built</h3>
+          <p class="body-s built-paragraph">Customers can change or cancel online until the cutoff. Staff edit the menu, seasonal dates and email wording without code. A health tab shows on one screen whether the store is working.</p>
         </div>
 
-        <p class="caption built-note" data-copy="case1.built.source-note" data-figma="630:3929 633:4282">Screens from a test copy of the store, with demo data</p>
+        <p class="caption built-note">Screens from a test copy of the store, with demo data</p>
 
-        <dialog class="preview on-inverse" aria-labelledby="preview-caption" data-figma="32:143 634:4452 634:4471">
-          <p class="label preview-count" data-copy="case1.built.preview-count">1 / 3</p>
+        <dialog class="preview on-inverse" aria-labelledby="preview-caption">
+          <p class="label preview-count">1 / 3</p>
           <button class="icon-button preview-close" type="button" aria-label="Close preview" autofocus>
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M14.4697 4.46973C14.7626 4.17684 15.2374 4.17684 15.5303 4.46973C15.8232 4.76262 15.8232 5.23738 15.5303 5.53028L11.0606 10L15.5303 14.4697C15.8232 14.7626 15.8232 15.2374 15.5303 15.5303C15.2374 15.8232 14.7626 15.8232 14.4697 15.5303L10 11.0606L5.53028 15.5303C5.23738 15.8232 4.76262 15.8232 4.46973 15.5303C4.17684 15.2374 4.17684 14.7626 4.46973 14.4697L8.93946 10L4.46973 5.53028C4.17684 5.23738 4.17684 4.76262 4.46973 4.46973C4.76262 4.17684 5.23738 4.17684 5.53028 4.46973L10 8.93946L14.4697 4.46973Z" fill="currentColor"/></svg>
           </button>
@@ -310,140 +310,140 @@
           <button class="icon-button preview-next" type="button" aria-label="Next sheet" aria-disabled="false">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M11.2197 5.21967C11.5126 4.92678 11.9874 4.92678 12.2803 5.21967L17.2803 10.2197C17.5732 10.5126 17.5732 10.9873 17.2803 11.2802L12.2803 16.2802C11.9874 16.5731 11.5126 16.5731 11.2197 16.2802C10.9268 15.9873 10.9268 15.5126 11.2197 15.2197L14.9395 11.4999H4.75C4.33579 11.4999 4 11.1642 4 10.7499C4 10.3357 4.33579 9.99994 4.75 9.99994H14.9395L11.2197 6.28022C10.9268 5.98732 10.9268 5.51256 11.2197 5.21967Z" fill="currentColor"/></svg>
           </button>
-          <p class="caption preview-caption" id="preview-caption" aria-live="polite" data-copy="case1.built.print-1">What to cook</p>
+          <p class="caption preview-caption" id="preview-caption" aria-live="polite">What to cook</p>
         </dialog>
       </section>
 
-      <section id="results" class="block results" data-block="3 · Results" data-figma="256:1550 256:2672">
-        <div class="section-header" data-figma="740:4972">
-          <p class="eyebrow section-eyebrow" data-copy="case1.results.eyebrow">Results</p>
-          <h2 class="heading-2" data-copy="case1.results.headline">More orders, fewer phone calls, smoother holiday rush</h2>
-          <p class="body-m section-intro" data-copy="case1.results.intro">The system launched on November 1st, just ahead of the holiday rush. These results compare the first 23 days with the same period last year.</p>
+      <section id="results" class="block results">
+        <div class="section-header">
+          <p class="eyebrow section-eyebrow">Results</p>
+          <h2 class="heading-2">More orders, fewer phone calls, smoother holiday rush</h2>
+          <p class="body-m section-intro">The system launched on November 1st, just ahead of the holiday rush. These results compare the first 23 days with the same period last year.</p>
         </div>
 
-        <ul class="stat-rows" role="list" data-figma="256:1555 256:2677">
-          <li class="stat-row stat-row-chart" data-figma="256:1561">
-            <p class="stat-number stat-row-number" data-copy="case1.results.stat-1">55% more orders</p>
-            <p class="body-l stat-row-text" data-copy="case1.results.stat-1-text">312 orders and $24,343 in sales in the first 23 days, compared with 201 orders in the same period last year.</p>
-            <figure class="results-chart-figure" data-figma="400:1667 400:1683">
+        <ul class="stat-rows" role="list">
+          <li class="stat-row stat-row-chart">
+            <p class="stat-number stat-row-number">55% more orders</p>
+            <p class="body-l stat-row-text">312 orders and $24,343 in sales in the first 23 days, compared with 201 orders in the same period last year.</p>
+            <figure class="results-chart-figure">
               <div class="chart chart-bars" aria-hidden="true" style="--max: 312">
-                <p class="label chart-title" data-copy="case1.results.chart-title">Orders, November 1st to 23rd</p>
+                <p class="label chart-title">Orders, November 1st to 23rd</p>
                 <div class="bar-rows">
                   <div class="bar-row" style="--value: 312">
-                    <span class="body-s bar-name" data-copy="case1.results.chart-this-year">This year</span>
-                    <span class="bar-track"><span class="bar bar-emphasis"></span><span class="label bar-value" data-copy="case1.results.chart-this-year-value">312</span></span>
+                    <span class="body-s bar-name">This year</span>
+                    <span class="bar-track"><span class="bar bar-emphasis"></span><span class="label bar-value">312</span></span>
                   </div>
                   <div class="bar-row" style="--value: 201">
-                    <span class="body-s bar-name" data-copy="case1.results.chart-last-year">Last year</span>
-                    <span class="bar-track"><span class="bar bar-context"></span><span class="label bar-value" data-copy="case1.results.chart-last-year-value">201</span></span>
+                    <span class="body-s bar-name">Last year</span>
+                    <span class="bar-track"><span class="bar bar-context"></span><span class="label bar-value">201</span></span>
                   </div>
                 </div>
               </div>
-              <p class="visually-hidden" data-copy="case1.results.chart-text">Bar chart: orders from November 1st to 23rd. This year 312, last year 201.</p>
+              <p class="visually-hidden">Bar chart: orders from November 1st to 23rd. This year 312, last year 201.</p>
             </figure>
           </li>
-          <li class="stat-row" data-figma="256:1556">
-            <p class="stat-number stat-row-number" data-copy="case1.results.stat-2">Bakery phone orders: reduced from 52&nbsp;to&nbsp;2</p>
-            <p class="body-l stat-row-text" data-copy="case1.results.stat-2-text">Phone orders fell from 46% of bakery orders to about 1%.</p>
+          <li class="stat-row">
+            <p class="stat-number stat-row-number">Bakery phone orders: reduced from 52&nbsp;to&nbsp;2</p>
+            <p class="body-l stat-row-text">Phone orders fell from 46% of bakery orders to about 1%.</p>
           </li>
-          <li class="stat-row" data-figma="740:4891">
-            <p class="stat-number stat-row-number" data-copy="case1.results.stat-3">118 pickups in one day</p>
-            <p class="body-l stat-row-text" data-copy="case1.results.stat-3-text">Printed cooking totals and pickup lists helped both kitchens handle a Thanksgiving peak of 146 holiday orders, with 118 picked up on a single day.</p>
+          <li class="stat-row">
+            <p class="stat-number stat-row-number">118 pickups in one day</p>
+            <p class="body-l stat-row-text">Printed cooking totals and pickup lists helped both kitchens handle a Thanksgiving peak of 146 holiday orders, with 118 picked up on a single day.</p>
           </li>
-          <li class="stat-row" data-figma="740:4980">
-            <p class="stat-number stat-row-number" data-copy="case1.results.stat-4">Bakery's old online store retired</p>
-            <p class="body-l stat-row-text" data-copy="case1.results.stat-4-text">The bakery's online store was a paid add-on to the Co-op's register platform. With the new system in place, the Co-op dropped that cost.</p>
+          <li class="stat-row">
+            <p class="stat-number stat-row-number">Bakery's old online store retired</p>
+            <p class="body-l stat-row-text">The bakery's online store was a paid add-on to the Co-op's register platform. With the new system in place, the Co-op dropped that cost.</p>
           </li>
-          <li class="stat-row stat-row-wide" data-figma="740:4931 256:2684">
-            <p class="stat-number stat-row-number" data-copy="case1.results.stat-5">8 manual steps replaced</p>
+          <li class="stat-row stat-row-wide">
+            <p class="stat-number stat-row-number">8 manual steps replaced</p>
             <ol class="process-list" role="list">
-              <li class="process"><span class="mono-s process-number" aria-hidden="true" data-copy="case1.results.process-1-number">01</span><span class="body-l" data-copy="case1.results.process-1">Staff place phone orders in the same system as customers</span></li>
-              <li class="process"><span class="mono-s process-number" aria-hidden="true" data-copy="case1.results.process-2-number">02</span><span class="body-l" data-copy="case1.results.process-2">Changes and cancellations happen in the order itself</span></li>
-              <li class="process"><span class="mono-s process-number" aria-hidden="true" data-copy="case1.results.process-3-number">03</span><span class="body-l" data-copy="case1.results.process-3">Orders are tracked in one dashboard, not an email inbox</span></li>
-              <li class="process"><span class="mono-s process-number" aria-hidden="true" data-copy="case1.results.process-4-number">04</span><span class="body-l" data-copy="case1.results.process-4">Tickets print, instead of being handwritten</span></li>
-              <li class="process"><span class="mono-s process-number" aria-hidden="true" data-copy="case1.results.process-5-number">05</span><span class="body-l" data-copy="case1.results.process-5">Production is managed in the dashboard</span></li>
-              <li class="process"><span class="mono-s process-number" aria-hidden="true" data-copy="case1.results.process-6-number">06</span><span class="body-l" data-copy="case1.results.process-6">Cooking and baking totals print for each day</span></li>
-              <li class="process"><span class="mono-s process-number" aria-hidden="true" data-copy="case1.results.process-7-number">07</span><span class="body-l" data-copy="case1.results.process-7">Pickup lists and order sheets print automatically</span></li>
-              <li class="process"><span class="mono-s process-number" aria-hidden="true" data-copy="case1.results.process-8-number">08</span><span class="body-l" data-copy="case1.results.process-8">Every order shows which team makes what</span></li>
+              <li class="process"><span class="mono-s process-number" aria-hidden="true">01</span><span class="body-l">Staff place phone orders in the same system as customers</span></li>
+              <li class="process"><span class="mono-s process-number" aria-hidden="true">02</span><span class="body-l">Changes and cancellations happen in the order itself</span></li>
+              <li class="process"><span class="mono-s process-number" aria-hidden="true">03</span><span class="body-l">Orders are tracked in one dashboard, not an email inbox</span></li>
+              <li class="process"><span class="mono-s process-number" aria-hidden="true">04</span><span class="body-l">Tickets print, instead of being handwritten</span></li>
+              <li class="process"><span class="mono-s process-number" aria-hidden="true">05</span><span class="body-l">Production is managed in the dashboard</span></li>
+              <li class="process"><span class="mono-s process-number" aria-hidden="true">06</span><span class="body-l">Cooking and baking totals print for each day</span></li>
+              <li class="process"><span class="mono-s process-number" aria-hidden="true">07</span><span class="body-l">Pickup lists and order sheets print automatically</span></li>
+              <li class="process"><span class="mono-s process-number" aria-hidden="true">08</span><span class="body-l">Every order shows which team makes what</span></li>
             </ol>
           </li>
         </ul>
       </section>
 
-      <section id="design-system" class="block design-system" data-block="4 · Design system" data-figma="256:1601 256:2712">
-        <div class="design-system-text" data-figma="256:1607">
+      <section id="design-system" class="block design-system">
+        <div class="design-system-text">
           <div class="section-header">
-            <p class="eyebrow section-eyebrow" data-copy="case1.design-system.eyebrow">Design system</p>
-            <h2 class="heading-2" data-copy="case1.design-system.headline">Keeping AI-built code on brand</h2>
+            <p class="eyebrow section-eyebrow">Design system</p>
+            <h2 class="heading-2">Keeping AI-built code on brand</h2>
           </div>
-          <div class="body-m text-stack" data-figma="256:1608">
-            <p data-copy="case1.design-system.paragraph-1">Claude Code writes code fast, and fast code drifts: a color typed by hand here, a size guessed there, until the storefront no longer matches the Co-op's design system. So I set up guardrails.</p>
-            <p data-copy="case1.design-system.paragraph-2">Every storefront value comes from a named token, like <code class="token-name">color-text-muted</code>, never a value typed by hand. A test fails if a raw color or font size slips in, and Claude Code can't call a change done until it passes. A second check compares the tokens with the Figma variables, so design and code stay in sync.</p>
+          <div class="body-m text-stack">
+            <p>Claude Code writes code fast, and fast code drifts: a color typed by hand here, a size guessed there, until the storefront no longer matches the Co-op's design system. So I set up guardrails.</p>
+            <p>Every storefront value comes from a named token, like <code class="token-name">color-text-muted</code>, never a value typed by hand. A test fails if a raw color or font size slips in, and Claude Code can't call a change done until it passes. A second check compares the tokens with the Figma variables, so design and code stay in sync.</p>
           </div>
         </div>
 
-        <figure class="case-figure" data-figma="256:1610 256:2719">
-          <div class="chart check-chart" aria-hidden="true" data-figma="454:1746 454:1770 454:1794">
+        <figure class="case-figure">
+          <div class="chart check-chart" aria-hidden="true">
             <div class="chart-part">
-              <p class="label chart-title" data-copy="case1.design-system.diagram-title">Figma-to-code check</p>
-              <p class="heading-3" data-copy="case1.design-system.diagram-total">0 unexplained differences<br>across 94 values</p>
+              <p class="label chart-title">Figma-to-code check</p>
+              <p class="heading-3">0 unexplained differences<br>across 94 values</p>
               <div class="share-bar">
                 <span class="share-bar-part share-bar-emphasis" style="--share: calc(100 * 60 / 94)"></span>
                 <span class="share-bar-part share-bar-context"></span>
               </div>
             </div>
             <ul class="check-ledger">
-              <li class="check-ledger-row"><span class="chart-swatch chart-swatch-emphasis"></span><span class="label check-ledger-count" data-copy="case1.design-system.diagram-mirrored-count">60</span><span class="body-s check-ledger-text" data-copy="case1.design-system.diagram-mirrored">mirrored in Figma</span></li>
-              <li class="check-ledger-row"><span class="chart-swatch chart-swatch-context"></span><span class="label check-ledger-count" data-copy="case1.design-system.diagram-kept-count">34</span><span class="body-s check-ledger-text" data-copy="case1.design-system.diagram-kept">kept in code on purpose, each with a written reason</span></li>
+              <li class="check-ledger-row"><span class="chart-swatch chart-swatch-emphasis"></span><span class="label check-ledger-count">60</span><span class="body-s check-ledger-text">mirrored in Figma</span></li>
+              <li class="check-ledger-row"><span class="chart-swatch chart-swatch-context"></span><span class="label check-ledger-count">34</span><span class="body-s check-ledger-text">kept in code on purpose, each with a written reason</span></li>
             </ul>
           </div>
-          <p class="visually-hidden" data-copy="case1.design-system.diagram-text">Diagram: the Figma-to-code check. 0 unexplained differences across 94 values: 60 mirrored in Figma, 34 kept in code on purpose, each with a written reason.</p>
-          <figcaption class="caption case-figure-caption" data-copy="case1.design-system.diagram-caption">A second check compares the core tokens with the Figma variables and flags anything that drifts</figcaption>
+          <p class="visually-hidden">Diagram: the Figma-to-code check. 0 unexplained differences across 94 values: 60 mirrored in Figma, 34 kept in code on purpose, each with a written reason.</p>
+          <figcaption class="caption case-figure-caption">A second check compares the core tokens with the Figma variables and flags anything that drifts</figcaption>
         </figure>
       </section>
 
     </main>
   </div>
 
-  <footer class="site-footer" data-figma="533:5309 392:1150">
-    <a class="link-standalone label closing-back" href="index.html" data-copy="case1.closing.back" data-figma="533:5346">← Back to home</a>
+  <footer class="site-footer">
+    <a class="link-standalone label closing-back" href="index.html">← Back to home</a>
 
-    <section id="contact" class="closing-band" data-block="5 · Closing band" data-figma="533:5313">
-      <h2 class="heading-1" data-copy="case1.closing.headline">Hola, let's talk</h2>
-      <p class="body-l closing-band-line" data-copy="case1.closing.line">I'm looking for my next team. If it's yours, I'd love to hear from you.</p>
+    <section id="contact" class="closing-band">
+      <h2 class="heading-1">Hola, let's talk</h2>
+      <p class="body-l closing-band-line">I'm looking for my next team. If it's yours, I'd love to hear from you.</p>
 
-      <ul class="contact-links" data-figma="533:5317 392:1158 392:1188">
+      <ul class="contact-links">
         <li class="copy-wrap">
           <a class="link-standalone body-m copy-email" href="mailto:jose.ochoa.conner@gmail.com">
-            <span data-copy="site.contact.email">jose.ochoa.conner<wbr>@gmail.com</span>
+            <span>jose.ochoa.conner<wbr>@gmail.com</span>
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M8.5 7H15.5C16.3284 7 17 7.67157 17 8.5V15.5C17 16.3284 16.3284 17 15.5 17H8.5C7.67157 17 7 16.3284 7 15.5V8.5C7 7.67157 7.67157 7 8.5 7Z" stroke-width="1.5" stroke="currentColor"/><path d="M13 4.5V4C13 3.73478 12.8946 3.48043 12.7071 3.29289C12.5196 3.10536 12.2652 3 12 3H4C3.73478 3 3.48043 3.10536 3.29289 3.29289C3.10536 3.48043 3 3.73478 3 4V12C3 12.2652 3.10536 12.5196 3.29289 12.7071C3.48043 12.8946 3.73478 13 4 13H4.5" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg>
           </a>
-          <span class="tooltip caption" role="status" data-copy="site.copy-email.copied" data-message="Email copied" data-figma="245:803 392:1250"></span>
+          <span class="tooltip caption" role="status" data-message="Email copied"></span>
         </li>
         <li>
           <a class="link-standalone body-m" href="https://www.linkedin.com/in/jose-antonio-ochoa/">
-            <span data-copy="case1.closing.linkedin">LinkedIn</span>
+            <span>LinkedIn</span>
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M15.4999 13.25C15.4999 13.6642 15.1642 14 14.7499 14C14.3357 14 13.9999 13.6642 13.9999 13.25V8.56055L7.28022 15.2803C6.98732 15.5732 6.51256 15.5732 6.21967 15.2803C5.92678 14.9874 5.92678 14.5126 6.21967 14.2197L12.9394 7.5H8.24994C7.83573 7.5 7.49994 7.16421 7.49994 6.75C7.49994 6.33579 7.83573 6 8.24994 6H14.7499C15.1642 6 15.4999 6.33579 15.4999 6.75V13.25Z" fill="currentColor"/></svg>
           </a>
         </li>
         <li>
           <a class="link-standalone body-m" href="assets/jose-antonio-ochoa-resume.pdf" type="application/pdf" download>
-            <span data-copy="case1.closing.resume">Resume (PDF)</span>
+            <span>Resume (PDF)</span>
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M15.5303 10.4697C15.8232 10.7626 15.8232 11.2374 15.5303 11.5303L10.5303 16.5303C10.2374 16.8232 9.76262 16.8232 9.46972 16.5303L4.46972 11.5303C4.17683 11.2374 4.17683 10.7626 4.46972 10.4697C4.76261 10.1768 5.23738 10.1768 5.53027 10.4697L9.25 14.1895V4C9.25 3.58579 9.58578 3.25 10 3.25C10.4142 3.25 10.75 3.58579 10.75 4V14.1895L14.4697 10.4697C14.7626 10.1768 15.2374 10.1768 15.5303 10.4697Z" fill="currentColor"/></svg>
           </a>
         </li>
       </ul>
     </section>
 
-    <div class="footer-row" data-figma="533:5321 392:1181">
+    <div class="footer-row">
       <div class="footer-identity">
         <p class="label footer-brand">
           <img src="assets/logo-mark.svg" alt="" width="32" height="32">
-          <span data-copy="site.footer.name">José Antonio Ochoa</span>
+          <span>José Antonio Ochoa</span>
         </p>
-        <p class="caption footer-credit" data-copy="site.footer.credit">© 2026</p>
+        <p class="caption footer-credit">© 2026</p>
       </div>
-      <div class="closing-band-pebbles" data-figma="533:5311 392:1068">
+      <div class="closing-band-pebbles">
         <img class="pebbles" src="assets/img/pebbles-cutout@2x.webp" alt="" width="322" height="464" loading="lazy" decoding="async">
       </div>
     </div>
