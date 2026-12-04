@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/ordering-system.css">
   <link rel="stylesheet" href="css/motion.css">
-  <script data-opener="first visit of a browser session, only when the styles arrive early" data-opener-limit-ms="250">try { if (!sessionStorage.getItem('opener-seen') && matchMedia('(prefers-reduced-motion: no-preference)').matches) { sessionStorage.setItem('opener-seen', '1'); if (performance.now() < Number(document.currentScript.dataset.openerLimitMs)) document.documentElement.classList.add('opener'); } } catch (error) {}</script>
+  <script data-opener="first visit of a browser session, only when the styles arrive early" data-opener-limit-ms="1000">try { if (!sessionStorage.getItem('opener-seen') && matchMedia('(prefers-reduced-motion: no-preference)').matches) { sessionStorage.setItem('opener-seen', '1'); if (performance.now() < Number(document.currentScript.dataset.openerLimitMs)) document.documentElement.classList.add('opener'); } } catch (error) {}</script>
 
   <script src="js/nav.js" defer></script>
   <script src="js/copy-email.js" defer></script>
@@ -63,10 +63,10 @@
 
         <nav class="rail-nav" aria-label="Sections">
           <ol class="rail-list">
-            <li><a class="rail-link" href="#found"><span class="mono-s rail-number" data-copy="case1.rail.found-number">01</span><span class="label rail-label" data-copy="case1.rail.found">What I found</span></a></li>
-            <li><a class="rail-link" href="#built"><span class="mono-s rail-number" data-copy="case1.rail.built-number">02</span><span class="label rail-label" data-copy="case1.rail.built">What I built</span></a></li>
-            <li><a class="rail-link" href="#results"><span class="mono-s rail-number" data-copy="case1.rail.results-number">03</span><span class="label rail-label" data-copy="case1.rail.results">Results</span></a></li>
-            <li><a class="rail-link" href="#design-system"><span class="mono-s rail-number" data-copy="case1.rail.design-system-number">04</span><span class="label rail-label" data-copy="case1.rail.design-system">Design system</span></a></li>
+            <li><a class="rail-link" href="#found"><span class="label rail-label" data-copy="case1.rail.found">What I found</span></a></li>
+            <li><a class="rail-link" href="#built"><span class="label rail-label" data-copy="case1.rail.built">What I built</span></a></li>
+            <li><a class="rail-link" href="#results"><span class="label rail-label" data-copy="case1.rail.results">Results</span></a></li>
+            <li><a class="rail-link" href="#design-system"><span class="label rail-label" data-copy="case1.rail.design-system">Design system</span></a></li>
           </ol>
         </nav>
       </div>

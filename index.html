@@ -33,7 +33,7 @@
   <link rel="stylesheet" href="css/home.css">
   <link rel="stylesheet" href="css/tour-slot.css">
   <link rel="stylesheet" href="css/motion.css">
-  <script data-opener="first visit of a browser session, only when the styles arrive early" data-opener-limit-ms="250">try { if (!sessionStorage.getItem('opener-seen') && matchMedia('(prefers-reduced-motion: no-preference)').matches) { sessionStorage.setItem('opener-seen', '1'); if (performance.now() < Number(document.currentScript.dataset.openerLimitMs)) document.documentElement.classList.add('opener'); } } catch (error) {}</script>
+  <script data-opener="first visit of a browser session, only when the styles arrive early" data-opener-limit-ms="1000">try { if (!sessionStorage.getItem('opener-seen') && matchMedia('(prefers-reduced-motion: no-preference)').matches) { sessionStorage.setItem('opener-seen', '1'); if (performance.now() < Number(document.currentScript.dataset.openerLimitMs)) document.documentElement.classList.add('opener'); } } catch (error) {}</script>
 
   <script src="js/nav.js" defer></script>
   <script src="js/copy-email.js" defer></script>

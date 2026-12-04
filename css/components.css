@@ -27,12 +27,6 @@
   text-decoration: none;
 }
 
-.rail-number {
-  flex-shrink: 0;
-  width: var(--space-l);
-  color: var(--color-text-muted);
-}
-
 .rail-label {
   white-space: nowrap;
   text-decoration-thickness: var(--border-thin);
